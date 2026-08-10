@@ -20,3 +20,5 @@ Admin Portal
 The Marketplace App includes a web-based administration portal for managing marketplace products.
 
 Live Admin Portal: https://marketplace-app-d6b93.web.app
+Login = username : kennethzirenga@gmail.com
+password : Kenneth1
