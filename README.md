@@ -9,10 +9,10 @@ The project also includes a web-based administration portal for managing product
 Group Members
 
 Name	Student ID
-Solomon N Mfune	BICTU1725
-Christopher Nkankha	BICTU2125
-Brian Gondwe	BICTU0725
-Kenneth Zirenga BICTU2625
+Solomon N Mfune	
+Christopher Nkankha	
+Brian Gondwe	
+Kenneth Zirenga 
 
 Implemented Features
 
